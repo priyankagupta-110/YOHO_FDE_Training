@@ -1,0 +1,6 @@
+{
+  "received_key": "demo-key-123",
+  "headers": {
+    "X-Api-Key": "demo-key-123"
+  }
+}

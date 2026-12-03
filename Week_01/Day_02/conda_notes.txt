@@ -1,0 +1,3 @@
+Use conda when working on data science, machine learning, or deep learning projects.
+Use conda when a project requires non-Python dependencies (like C/C++ libraries or CUDA) alongside Python packages.
+Use venv for lightweight, standard Python projects where pip packages are sufficient.
