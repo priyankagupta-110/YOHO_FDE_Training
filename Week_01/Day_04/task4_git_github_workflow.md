@@ -2,7 +2,7 @@
 
 ## Submission Links
 - **GitHub Repository:** https://github.com
-- **Merged Pull Request (#1):** https://github.com/pull/1
+- **Merged Pull Request (#1):** https://github.com/priyankagupta-110/ai-training-week1/pull/1
 
 ## Workflow Summary
 1. Created public repository `ai-training-week1` on GitHub and cloned locally.
@@ -24,3 +24,4 @@
 * a3d8a8f Add .gitignore
 * c7e6456 Initial commit
 ``
+
