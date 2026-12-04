@@ -1,29 +1,7 @@
-﻿# Week 1 - Day 5: Employee Data Analysis & Visualisation
-
-## How to Run This Project
-1. Activate the virtual environment:
-   `powershell
-   & d:\YOHO\YOHO_FDE_Training\.venv\Scripts\Activate.ps1
-   `
-2. Install dependencies:
-   `powershell
-   pip install -r requirements.txt
-   `
-3. Run 	ask1_data_cleaning.ipynb to clean employees_1480.csv and save clean_data.csv.
-4. Run 	ask2_exploratory_analysis.ipynb for summary stats, correlations, and department budget merges.
-5. Run 	ask3_five_visualisations.ipynb to generate the 5 charts in eports/figures/ and view the summary report (	ask3_five_visualisations.html).
-6. (Bonus) Launch the Streamlit dashboard:
-   `powershell
-   streamlit run bonus_streamlit_app.py
-   `
-"@ | Out-File -FilePath README.md -Encoding utf8
-
-# 4. Write the Bonus Streamlit app displaying two charts
-@"
-import streamlit as st
+﻿import streamlit as st
 import pandas as pd
 
-st.title("Employee Compensation & Workforce Dashboard")
+st.title("Employee Compensation and Workforce Dashboard")
 st.write("Week 1 - Day 5 Bonus Challenge: Interactive Chart Display")
 
 df = pd.read_csv("clean_data.csv")
