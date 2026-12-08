@@ -1,0 +1,21 @@
+,EmployeeID,Department,City,Gender,Age,MonthlyIncome,YearsAtCompany,Attrition
+0,1001,Research & Development,Pune,Male,34,41980,17,No
+1,1002,Finance,Chennai,Male,48,65640,12,No
+2,1003,Human Resources,Mumbai,Male,57,86777,11,No
+3,1004,Research & Development,Hyderabad,Male,28,51466,16,No
+4,1005,Sales,Bengaluru,Male,43,62164,3,No
+5,1006,Sales,Pune,Female,31,72494,22,No
+6,1007,Sales,Hyderabad,Female,36,91467,9,No
+7,1008,It,Mumbai,Male,36,82059,10,No
+8,1009,Research & Development,Bengaluru,Male,25,82971,5,No
+9,1010,Human Resources,Bengaluru,Female,53,55622,5,Yes
+10,1011,Sales,Pune,Male,44,73842,8,No
+11,1012,Finance,Chennai,Male,27,49117,14,No
+12,1013,It,Mumbai,Female,45,83602,1,No
+13,1014,Sales,Pune,Male,41,90327,3,No
+14,1015,Sales,Mumbai,Male,58,77174,12,No
+15,1016,Sales,Chennai,Female,41,56917,16,No
+16,1017,Research & Development,Chennai,Male,33,60518,7,No
+17,1018,Research & Development,Pune,Male,54,104743,7,No
+18,1019,Research & Development,Chennai,Female,49,57284,21,No
+19,1020,Sales,Hyderabad,Male,29,88100,11,No
