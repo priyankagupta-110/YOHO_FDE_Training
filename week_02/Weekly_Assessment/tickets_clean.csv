@@ -1,0 +1,39 @@
+text,category
+I was charged twice for my monthly subscription,Billing
+Need a copy of my last invoice for tax filing,Billing
+My credit card payment failed during renewal,Billing
+Cancel my plan and refund my last payment,Billing
+Why did my monthly bill increase this month?,Billing
+Update my billing address on the invoice,Billing
+Where can I download my GST tax invoice?,Billing
+Promo code discount did not apply to my bill,Billing
+Charged again after I already cancelled my subscription,Billing
+Change my payment method to a different credit card,Billing
+Overcharged on my annual subscription invoice,Billing
+How do I request a billing refund for unused days?,Billing
+Invoice shows the wrong company GST tax number,Billing
+Card payment declined even though my card is active,Billing
+The app crashes every time I click export,Technical
+Getting a 500 internal server error on dashboard,Technical
+Dashboard page crashes and throws server error,Technical
+Cannot upload files because server returns error,Technical
+API webhook error when triggering server events,Technical
+App freezes and crashes on the analytics page,Technical
+Mobile app sync error with desktop server,Technical
+Broken API endpoint returning 404 server error,Technical
+Export feature crashes with a database error,Technical
+Search API crashes when filtering large datasets,Technical
+Video player crashes with playback error in browser,Technical
+Browser extension throws timeout error on startup,Technical
+I forgot my password and cannot log in to account,Account
+How do I change my account login email address?,Account
+My user account is locked after failed password logins,Account
+Add a new user profile to my workspace account,Account
+Delete my user account and profile permanently,Account
+Change my account profile display username,Account
+Admin user permissions are not working on account,Account
+Did not receive my account email verification link,Account
+How to enable two-factor authentication on user account?,Account
+Transfer workspace account ownership to another user,Account
+Reset my security recovery questions,Account
+Deactivate an old employee user profile seat,Account
