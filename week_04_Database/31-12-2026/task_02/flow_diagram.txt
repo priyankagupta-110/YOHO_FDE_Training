@@ -1,0 +1,19 @@
+OAuth 2.0 Authorization Code Flow Diagram:
+
+[User Browser] ---> 1. GET /login ---> [FastAPI App]
+
+     |                                       |
+     |<-- 2. Redirect to GitHub (+ state) <--|
+     v
+[GitHub Consent Page]
+     |
+     |--- 3. User approves -> Redirect to /callback?code=xxxx&state=yyyy
+     v
+[FastAPI App] ---> 4. Verify state & POST /login/oauth/access_token (code + secret) ---> [GitHub]
+
+     |                                                                                       |
+     |<-- 5. Returns access_token (gho_****) <-----------------------------------------------|
+     |
+     |--- 6. GET /user (Header: Bearer access_token) --------------------------------------> [GitHub API]
+
+     |<-- 7. Returns user JSON -> Print username (priyankagupta-110) ------------------------|
